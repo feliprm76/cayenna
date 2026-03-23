@@ -1,0 +1,42 @@
+[
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "Su pedido ha sido creado con \u00e9xito. Nos vemos a las 9, Sr. Rocha."
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 00:54:02] nada mas eso"
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 00:54:10] si"
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 00:54:17] efectivo"
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 01:00:20] 1 nada mas a las 9 de la tarde"
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 01:00:33] solo eso"
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 01:00:45] nada mas eso cuanto seria"
+    },
+    {
+        "tipo": "PEDIDO",
+        "usuario": "7676199843",
+        "detalle": "[2026-03-23 01:00:53] tarjeta"
+    }
+]
